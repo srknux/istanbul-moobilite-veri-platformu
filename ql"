@@ -1,0 +1,38 @@
+[90m┌─────────────────────────────────────┐
+│┌───────────────────────────────────┐│
+││         HTTPFS HTTP Stats         ││
+││                                   ││
+││            in: 3.9 KiB            ││
+││            out: 0 bytes           ││
+││              #HEAD: 0             ││
+││              #GET: 1              ││
+││              #PUT: 0              ││
+││              #POST: 0             ││
+││             #DELETE: 0            ││
+││            #OPTIONS: 0            ││
+│└───────────────────────────────────┘│
+└─────────────────────────────────────┘
+[00m[90m╭─ [00m[1mSummary[00m[90m ───────────╮
+[00m[90m│ [00m[90mTotal Time: [00m[90m [00m0.821s[90m │
+[00m[90m│ [00m[90mData Read: [00m[90m[00m120.4 MB[90m │
+[00m[90m╰─────────────────────╯
+[00m[90m╭─ [00m[1m[32mTable Scan[00m[90m ─────────────────────────────────────╮[00m[90m
+[00m[90m│ [00m[90mFunction: [00mICEBERG_SCAN[90m                           │[00m[90m
+[00m[90m│ [00m[90mProjections: [00mtransition_date, transition_hour,[90m   │[00m[90m
+[00m[90m│ [00m[90m             [00mtransport_type_id, road_type, line,[90m │[00m[90m
+[00m[90m│ [00m[90m             [00mtransfer_type, product_kind,[90m        │[00m[90m
+[00m[90m│ [00m[90m             [00mtransaction_type_desc, town,[90m        │[00m[90m
+[00m[90m│ [00m[90m             [00mline_name, station_poi_desc_cd, …[90m   │[00m[90m
+[00m[90m│ [00m[90mTotal Files Read: [00m4[90m                              │[00m[90m
+[00m[90m│ [00m[90mFilename(s):[00m[90m                                     │[00m[90m
+[00m[90m│ [00mfile:///workspaces/istanbul-moobilite-veri-plat…[90m │[00m[90m
+[00m[90m│ [00mfile:///workspaces/istanbul-moobilite-veri-plat…[90m │[00m[90m
+[00m[90m│ [00mfile:///workspaces/istanbul-moobilite-veri-plat…[90m │[00m[90m
+[00m[90m│ [00mfile:///workspaces/istanbul-moobilite-veri-plat…[90m │[00m[90m
+[00m[90m│ [00m[90mRow Groups Scanned: [00m36 / 36[90m                      │[00m[90m
+[00m[90m│ [00m16,779,679 rows[90m                            [00m[1m[31m1.39s[00m[90m │[00m[90m
+[00m[90m╰──────────────────────────────────────────────────╯[00m[90m
+[00m
+[90m
+type .web to open the query profile in a browser
+[00m
